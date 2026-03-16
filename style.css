@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+background-color: rgb(216, 153, 211);
+}
+
+.fundo {
+    width: 660px;
+    margin: 0 auto;
+}
+
+.flex{
+    display: flex;
+
+}
+
+.azul{
+    background-color: rgb(141, 215, 245);
+    padding: 80px;
+    margin: 10px;
+    text-align: center;
+}
+
+.azuis{
+    background-color: rgb(141, 215, 245);
+    padding: 80px;
+    margin: 10px;
+    text-align: center;
+}
+
+.alongar{
+    padding-right: 300px;
+    text-align: center;
+}
+
+.esticar{
+    padding-bottom: 220px;
+}
+
+.aumentar{
+    padding-bottom: 100px;
+}
+
